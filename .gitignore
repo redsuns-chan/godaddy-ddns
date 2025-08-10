@@ -1,0 +1,20 @@
+# Ignore Docker-related files
+*.log
+*.pid
+*.tar
+*.gz
+*.tmp
+# Docker Compose override files
+/docker-compose.override.yml
+# Docker environment files
+.env
+# Docker volumes
+volumes/
+# Docker build output
+**/build/
+# Dockerfile backups
+Dockerfile.*.bak
+# Ignore Docker Desktop settings
+.docker/
+# Ignore container-specific files
+container-data/
